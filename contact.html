@@ -3,13 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Poodle Doodle Pet Adoptions</title>
+    <title>Pacifica Pet Adoptions</title>
 
     <link rel="stylesheet" href="styles.css">
 
 </head>
 
 <body>
+    <div class="images">
+        <img src="images/puppy1.jpg" alt="Poodle1">
+        <img src="images/puppy2.jpg" alt="Poodle2">
+        <img src="images/puppy3.jpg" alt="Poodle3">
+        <img src="images/puppy4.jpg" alt="Poodle4">
+        <img src="images/puppy5.jpg" alt="Poodle5">
+        <img src="images/puppy6.jpg" alt="Poodle6">
+    </div>
+
     <nav>
     <ul>
         <li><a href="index.html">Home</a></li>
@@ -21,6 +30,7 @@
     <h1>How to Contact Us</h1>
     <p>Have questions or want to learn more about our pet adoption process? Feel free to reach out to us!</p>
     <form action="submit_form.php" method="post">
+    <fieldset>
     <div class="container">
         <label for="name">Name:</label><br>
         <input type="text" id="name" name="name" required><br><br>
@@ -30,8 +40,11 @@
         
         <label for="message">Message:</label><br>
         <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
         <input type="submit" value="Submit">
+        
     </div>
+    </fieldset>
     </form>
 </main>
 </body>

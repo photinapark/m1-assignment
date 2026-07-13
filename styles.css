@@ -1,18 +1,31 @@
+/* Top Images*/
+.images {
+    text-align: center;
+}
+
+.images img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
 /* Navigation */
 nav {
     background-color: #d9eef7;
-    padding: 15px;
+    padding: 5px;
 }
 nav ul {
     text-align: center;
 }
 nav li {
     display: inline-block;
-    margin: 0 20px;
+    margin: 0 30px;
 }
 nav a {
     text-decoration: none;
-    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+    color:dimgrey;
+    font-size: 20px;
     font-weight: bold;
 }
 nav a:hover {
@@ -23,9 +36,64 @@ main {
     font-family: Arial, Helvetica, sans-serif;
     padding: 30px;
 }
-main h1, h2 {
-    color:brown;
+main h1, main h2 {
+    color:#8B2E2E;
     font-weight: 800;
 }
+main p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+main ul {
+    margin-top: 20px;
+    margin-left: 30px;
+}
 
+main li {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #555;
+}
+/* Table */
+table {
+    width: 80%;
+    margin: 40px;
+    border-collapse: collapse;
+}
 
+table, th, td {
+    border: 1px solid #999;
+}
+
+th {
+    background-color: #8B2E2E;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Form */
+fieldset {
+    border-color:#999;
+    width: 800px;
+}
+.container input {
+    width: 300px;
+    height: 20px;
+}
+.container textarea {
+    width: 500px;
+    height: 200px;
+}
+input[type="submit"] {
+    background-color: #8B2E2E;
+    color: white;
+    width: 100px;
+    height: 35px;
+    border: none;
+}
