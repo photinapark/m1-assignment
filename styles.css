@@ -1,0 +1,31 @@
+/* Navigation */
+nav {
+    background-color: #d9eef7;
+    padding: 15px;
+}
+nav ul {
+    text-align: center;
+}
+nav li {
+    display: inline-block;
+    margin: 0 20px;
+}
+nav a {
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #4977D1;
+}
+/* Main */
+main {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+main h1, h2 {
+    color:brown;
+    font-weight: 800;
+}
+
+
